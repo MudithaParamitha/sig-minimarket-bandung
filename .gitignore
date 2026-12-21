@@ -1,0 +1,18 @@
+# umum
+.DS_Store
+.idea/
+.vscode/
+*.log
+# Laravel
+web/vendor/
+web/node_modules/
+web/.env
+web/storage/*.key
+# Android
+mobile/.gradle/
+mobile/build/
+mobile/app/build/
+mobile/local.properties
+mobile/*.iml
+# data besar
+data/raw/*.osm.pbf
